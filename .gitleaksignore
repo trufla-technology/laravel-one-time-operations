@@ -1,0 +1,4 @@
+# gitleaks ignore list (DEVOPS-522): findings reviewed as false positives. One fingerprint per line.
+# A false positive blocks your commit or the secret-scan check? Copy its fingerprint from the gitleaks output
+# (commit:file:rule:line, or file:rule:line for the pre-commit hook) and add it here in your PR.
+# Never add a real secret: remove it, rotate it and tell DevOps.
